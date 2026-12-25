@@ -5,6 +5,7 @@
 [![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-Profile-informational?style=flat&logo=linkedin&logoColor=white&color=3A80D2)](https://www.linkedin.com/in/saidzitouni/)
 [![Hackerrank Badge](https://img.shields.io/badge/Hackerrank-Profile-informational?style=flat&logo=hackerrank&logoColor=white&color=3A80D2)](https://www.hackerrank.com/zitouni_sd)
 [![Gmail Badge](https://img.shields.io/badge/gmail-Profile-informational?style=flat&logo=gmail&logoColor=white&color=3A80D2)](mailto:zitouni.sd@gmail.com)
+[![Blog Badge](https://img.shields.io/badge/Blog-Articles-informational?style=flat&logo=jekyll&logoColor=white&color=3A80D2)](https://saidworks.github.io/)
 
 <hr/>
 
@@ -15,6 +16,14 @@
 - 🏠 I run a homelab for self-hosted AI/ML experiments and infrastructure automation.
 - 📖 Environmental Science graduate turned software engineer.
 - ⚡ Fun fact: I like and collect ✏️ **pens**.
+
+## ✍️ Latest Articles
+
+- [GitHub Copilot in VS Code for Java (Spring) & C# (.NET)](https://saidworks.github.io/articles/github-copilot-oop/)
+- [GitHub Copilot in VS Code for Angular, Flask & FastAPI](https://saidworks.github.io/articles/github-copilot-py-ts/)
+- [Llama.cpp Guide: Model Management and Server Setup](https://saidworks.github.io/articles/llama-ccp/)
+
+More on [my blog](https://saidworks.github.io/).
 
 ## 🔥 Streak Stats
 
