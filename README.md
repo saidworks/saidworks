@@ -1,10 +1,10 @@
 [![Zitouni's GitHub Banner](./images/github-banner.png)](#)
 
-![Profile Views](https://komarev.com/ghpvc/?username=saidworks&color=blue)
+![Profile Views](https://komarev.com/ghpvc/?username=saidworks&color=3A80D2)
 ![GitHub followers](https://img.shields.io/github/followers/saidworks?style=social)
-[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-Profile-informational?style=flat&logo=linkedin&logoColor=white&color=0D76A8)](https://www.linkedin.com/in/saidzitouni/)
-[![Hackerrank Badge](https://img.shields.io/badge/Hackerrank-Profile-informational?style=flat&logo=hackerrank&logoColor=white&color=0D76A8)](https://www.hackerrank.com/zitouni_sd)
-[![Gmail Badge](https://img.shields.io/badge/gmail-Profile-informational?style=flat&logo=gmail&logoColor=white&color=0D76A8)](mailto:zitouni.sd@gmail.com)
+[![LinkedIn Badge](https://img.shields.io/badge/LinkedIn-Profile-informational?style=flat&logo=linkedin&logoColor=white&color=3A80D2)](https://www.linkedin.com/in/saidzitouni/)
+[![Hackerrank Badge](https://img.shields.io/badge/Hackerrank-Profile-informational?style=flat&logo=hackerrank&logoColor=white&color=3A80D2)](https://www.hackerrank.com/zitouni_sd)
+[![Gmail Badge](https://img.shields.io/badge/gmail-Profile-informational?style=flat&logo=gmail&logoColor=white&color=3A80D2)](mailto:zitouni.sd@gmail.com)
 
 <hr/>
 
@@ -18,103 +18,103 @@
 
 ## 🔥 Streak Stats
 
-<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=saidworks&theme=algolia" alt="saidworks"  /></p>
+<p align="center"><img src="https://github-readme-streak-stats.herokuapp.com/?user=saidworks&background=00000000&hide_border=true&ring=3A80D2&fire=3A80D2&stroke=3A80D2&currStreakNum=3A80D2&currStreakLabel=3A80D2&sideNums=3A80D2&sideLabels=3A80D2&dates=3A80D2" alt="saidworks"  /></p>
 
 ## 🛠️ Technologies & Tools
 
 ### 💻 Backend & Languages
 
-<div style="display: flex; flex-wrap: wrap; gap: 10px;">
-    <div><a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a></div>
-    <div><a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a></div>
-    <div><a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a></div>
-    <div><a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a></div>
-    <div><a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a></div>
-    <div><a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original-wordmark.svg" alt="spring" width="40" height="40"/> </a></div>
-    <div><a href="https://dotnet.microsoft.com/apps/aspnet" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" alt="aspnet" width="40" height="40"/> </a></div>
-    <div><a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/flask/flask-original-wordmark.svg" alt="flask" width="40" height="40"/> </a></div>
-</div>
+<p>
+  <a href="https://www.java.com"><img src="./images/icons/java.svg" alt="Java" title="Java" width="80" height="64"/></a>
+  <a href="https://www.python.org"><img src="./images/icons/python.svg" alt="Python" title="Python" width="80" height="64"/></a>
+  <a href="https://docs.microsoft.com/en-us/dotnet/csharp/"><img src="./images/icons/csharp.svg" alt="C#" title="C#" width="80" height="64"/></a>
+  <a href="https://golang.org"><img src="./images/icons/go.svg" alt="Go" title="Go" width="80" height="64"/></a>
+  <a href="https://www.php.net"><img src="./images/icons/php.svg" alt="PHP" title="PHP" width="80" height="64"/></a>
+  <a href="https://spring.io/"><img src="./images/icons/spring.svg" alt="Spring" title="Spring" width="80" height="64"/></a>
+  <a href="https://dotnet.microsoft.com/apps/aspnet"><img src="./images/icons/aspnet.svg" alt="ASP.NET" title="ASP.NET" width="80" height="64"/></a>
+  <a href="https://flask.palletsprojects.com/"><img src="./images/icons/flask.svg" alt="Flask" title="Flask" width="80" height="64"/></a>
+</p>
 
 ### 🌐 Frontend
 
-<div style="display: flex; flex-wrap: wrap; gap: 10px;">
-    <div><a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a></div>
-    <div><a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a></div>
-    <div><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a></div>
-    <div><a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" alt="angular" width="40" height="40"/> </a></div>
-    <div><a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a></div>
-    <div><a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a></div>
-</div>
+<p>
+  <a href="https://www.w3.org/html/"><img src="./images/icons/html5.svg" alt="HTML5" title="HTML5" width="80" height="64"/></a>
+  <a href="https://www.w3schools.com/css/"><img src="./images/icons/css3.svg" alt="CSS3" title="CSS3" width="80" height="64"/></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="./images/icons/javascript.svg" alt="JavaScript" title="JavaScript" width="80" height="64"/></a>
+  <a href="https://angular.io"><img src="./images/icons/angular.svg" alt="Angular" title="Angular" width="80" height="64"/></a>
+  <a href="https://getbootstrap.com"><img src="./images/icons/bootstrap.svg" alt="Bootstrap" title="Bootstrap" width="80" height="64"/></a>
+  <a href="https://sass-lang.com"><img src="./images/icons/sass.svg" alt="Sass" title="Sass" width="80" height="64"/></a>
+</p>
 
 ### ☁️ Cloud & DevOps
 
-<div style="display: flex; flex-wrap: wrap; gap: 10px;">
-    <div><a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a></div>
-    <div><a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="40" height="40"/> </a></div>
-    <div><a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a></div>
-    <div><a href="https://www.terraform.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/terraformio/terraformio-icon.svg" alt="terraform" width="40" height="40"/> </a></div>
-    <div><a href="https://www.jenkins.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="40" height="40"/> </a></div>
-    <div><a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a></div>
-    <div><a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a></div>
-    <div><a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a></div>
-</div>
+<p>
+  <a href="https://aws.amazon.com"><img src="./images/icons/aws.svg" alt="AWS" title="AWS" width="80" height="64"/></a>
+  <a href="https://azure.microsoft.com/en-in/"><img src="./images/icons/azure.svg" alt="Azure" title="Azure" width="80" height="64"/></a>
+  <a href="https://www.docker.com/"><img src="./images/icons/docker.svg" alt="Docker" title="Docker" width="80" height="64"/></a>
+  <a href="https://www.terraform.io/"><img src="./images/icons/terraform.svg" alt="Terraform" title="Terraform" width="80" height="64"/></a>
+  <a href="https://www.jenkins.io"><img src="./images/icons/jenkins.svg" alt="Jenkins" title="Jenkins" width="80" height="64"/></a>
+  <a href="https://git-scm.com/"><img src="./images/icons/git.svg" alt="Git" title="Git" width="80" height="64"/></a>
+  <a href="https://www.gnu.org/software/bash/"><img src="./images/icons/bash.svg" alt="Bash" title="Bash" width="80" height="64"/></a>
+  <a href="https://www.linux.org/"><img src="./images/icons/linux.svg" alt="Linux" title="Linux" width="80" height="64"/></a>
+</p>
 
 ### 🗄️ Databases
 
-<div style="display: flex; flex-wrap: wrap; gap: 10px;">
-    <div><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a></div>
-    <div><a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a></div>
-    <div><a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a></div>
-    <div><a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a></div>
-</div>
+<p>
+  <a href="https://www.mysql.com/"><img src="./images/icons/mysql.svg" alt="MySQL" title="MySQL" width="80" height="64"/></a>
+  <a href="https://www.postgresql.org"><img src="./images/icons/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="80" height="64"/></a>
+  <a href="https://mariadb.org/"><img src="./images/icons/mariadb.svg" alt="MariaDB" title="MariaDB" width="80" height="64"/></a>
+  <a href="https://www.sqlite.org/"><img src="./images/icons/sqlite.svg" alt="SQLite" title="SQLite" width="80" height="64"/></a>
+</p>
 
 ### 🤖 AI & LLM Frameworks
 
-<div style="display: flex; flex-wrap: wrap; gap: 10px;">
-    <div><a href="https://www.langchain.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/langchain.svg" alt="langchain" width="40" height="40"/> </a></div>
-    <div><a href="https://spring.io/projects/spring-ai" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original-wordmark.svg" alt="spring-ai" width="40" height="40"/> </a></div>
-    <div><a href="https://github.com/ggml-org/llama.cpp" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/ggml-org/llama.cpp/master/media/llama1-icon.svg" alt="llama.cpp" width="40" height="40"/> </a></div>
-    <div><a href="https://ollama.ai/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/ollama.svg" alt="ollama" width="40" height="40"/> </a></div>
-</div>
+<p>
+  <a href="https://www.langchain.com/"><img src="./images/icons/langchain.svg" alt="LangChain" title="LangChain" width="80" height="64"/></a>
+  <a href="https://spring.io/projects/spring-ai"><img src="./images/icons/spring-ai.svg" alt="Spring AI" title="Spring AI" width="80" height="64"/></a>
+  <a href="https://github.com/ggml-org/llama.cpp"><img src="./images/icons/llama.cpp.svg" alt="llama.cpp" title="llama.cpp" width="80" height="64"/></a>
+  <a href="https://ollama.ai/"><img src="./images/icons/ollama.svg" alt="Ollama" title="Ollama" width="80" height="64"/></a>
+</p>
 
 ### 🛠️ AI Agent Tools
 
-<div style="display: flex; flex-wrap: wrap; gap: 10px;">
-    <div><a href="https://github.com/opencode-ai/opencode" target="_blank" rel="noreferrer"> <img src="https://opencode.ai/favicon.ico" alt="opencode" width="40" height="40"/> </a></div>
-    <div><a href="https://github.com/anthropics/claude-code" target="_blank" rel="noreferrer"> <img src="https://www.anthropic.com/favicon.ico" alt="claude-code" width="40" height="40"/> </a></div>
-    <div><a href="https://github.com/features/copilot" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/githubcopilot.svg" alt="github-copilot" width="40" height="40"/> </a></div>
-    <div><a href="https://cursor.sh/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/cursor.svg" alt="cursor" width="40" height="40"/> </a></div>
-    <div><a href="https://kiro.so/" target="_blank" rel="noreferrer"> <img src="https://kiro.dev/favicon.ico" alt="kiro" width="40" height="40"/> </a></div>
-    <div><a href="https://github.com/block/goose" target="_blank" rel="noreferrer"> <img src="https://goose.block.garden/favicon.ico" alt="goose" width="40" height="40"/> </a></div>
-</div>
+<p>
+  <a href="https://opencode.ai/"><img src="./images/icons/opencode.svg" alt="OpenCode" title="OpenCode" width="80" height="64"/></a>
+  <a href="https://github.com/anthropics/claude-code"><img src="./images/icons/claude-code.svg" alt="Claude Code" title="Claude Code" width="80" height="64"/></a>
+  <a href="https://github.com/features/copilot"><img src="./images/icons/github-copilot.svg" alt="Copilot" title="Copilot" width="80" height="64"/></a>
+  <a href="https://cursor.sh/"><img src="./images/icons/cursor.svg" alt="Cursor" title="Cursor" width="80" height="64"/></a>
+  <a href="https://kiro.dev/"><img src="./images/icons/kiro.svg" alt="Kiro" title="Kiro" width="80" height="64"/></a>
+  <a href="https://github.com/block/goose"><img src="./images/icons/goose.svg" alt="Goose" title="Goose" width="80" height="64"/></a>
+</p>
 
 ### 🧪 Testing & Quality
 
-<div style="display: flex; flex-wrap: wrap; gap: 10px;">
-    <div><a href="https://junit.org/junit5/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="junit" width="40" height="40"/> <span style="font-size:16px; font-weight:bold; vertical-align:middle; margin-left:5px;">JUnit</span> </a></div>
-    <div><a href="https://docs.pytest.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="pytest" width="40" height="40"/> <span style="font-size:16px; font-weight:bold; vertical-align:middle; margin-left:5px;">pytest</span> </a></div>
-    <div><a href="https://cucumber.io/" target="_blank" rel="noreferrer"> <span style="font-size:20px;">🥒</span> <span style="font-size:16px; font-weight:bold; vertical-align:middle; margin-left:5px;">Cucumber</span> </a></div>
-    <div><a href="https://xunit.net/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dotnetcore/dotnetcore-original.svg" alt="xunit" width="40" height="40"/> <span style="font-size:16px; font-weight:bold; vertical-align:middle; margin-left:5px;">xUnit</span> </a></div>
-    <div><a href="https://jmeter.apache.org/" target="_blank" rel="noreferrer"> <span style="font-size:18px; font-weight:bold; vertical-align:middle;">⚡ JMeter</span> </a></div>
-    <div><a href="https://www.sonarsource.com/products/sonarqube/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sonarqube/sonarqube-original.svg" alt="sonarqube" width="40" height="40"/> </a></div>
-    <div><a href="https://snyk.io/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/snyk.svg" alt="snyk" width="40" height="40"/> </a></div>
-    <div><a href="https://portswigger.net/burp" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/burpsuite.svg" alt="burpsuite" width="40" height="40"/> </a></div>
-    <div><a href="https://aquasecurity.github.io/trivy/" target="_blank" rel="noreferrer"> <span style="font-size:18px; font-weight:bold; vertical-align:middle;">🔍 Trivy</span> </a></div>
-</div>
+<p>
+  <a href="https://junit.org/junit5/"><img src="./images/icons/junit.svg" alt="JUnit" title="JUnit" width="80" height="64"/></a>
+  <a href="https://docs.pytest.org/"><img src="./images/icons/pytest.svg" alt="pytest" title="pytest" width="80" height="64"/></a>
+  <a href="https://cucumber.io/"><img src="./images/icons/cucumber.svg" alt="Cucumber" title="Cucumber" width="80" height="64"/></a>
+  <a href="https://xunit.net/"><img src="./images/icons/xunit.svg" alt="xUnit" title="xUnit" width="80" height="64"/></a>
+  <a href="https://jmeter.apache.org/"><img src="./images/icons/jmeter.svg" alt="JMeter" title="JMeter" width="80" height="64"/></a>
+  <a href="https://www.sonarsource.com/products/sonarqube/"><img src="./images/icons/sonarqube.svg" alt="SonarQube" title="SonarQube" width="80" height="64"/></a>
+  <a href="https://snyk.io/"><img src="./images/icons/snyk.svg" alt="Snyk" title="Snyk" width="80" height="64"/></a>
+  <a href="https://portswigger.net/burp"><img src="./images/icons/burpsuite.svg" alt="Burp Suite" title="Burp Suite" width="80" height="64"/></a>
+  <a href="https://aquasecurity.github.io/trivy/"><img src="./images/icons/trivy.svg" alt="Trivy" title="Trivy" width="80" height="64"/></a>
+</p>
 
 ### 🖥️ Operating Systems
 
-<div style="display: flex; flex-wrap: wrap; gap: 10px;">
-    <div><a href="https://archlinux.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/archlinux/archlinux-original-wordmark.svg" alt="arch-linux" width="40" height="40"/> </a></div>
-    <div><a href="https://ubuntu.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/ubuntu/ubuntu-original-wordmark.svg" alt="ubuntu" width="40" height="40"/> </a></div>
-    <div><a href="https://www.apple.com/macos/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apple/apple-original.svg" alt="macos" width="40" height="40"/> </a></div>
-    <div><a href="https://www.microsoft.com/windows" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/windows11/windows11-original-wordmark.svg" alt="windows" width="40" height="40"/> </a></div>
-</div>
+<p>
+  <a href="https://archlinux.org"><img src="./images/icons/arch-linux.svg" alt="Arch Linux" title="Arch Linux" width="80" height="64"/></a>
+  <a href="https://ubuntu.com"><img src="./images/icons/ubuntu.svg" alt="Ubuntu" title="Ubuntu" width="80" height="64"/></a>
+  <a href="https://www.apple.com/macos/"><img src="./images/icons/macos.svg" alt="macOS" title="macOS" width="80" height="64"/></a>
+  <a href="https://www.microsoft.com/windows"><img src="./images/icons/windows.svg" alt="Windows" title="Windows" width="80" height="64"/></a>
+</p>
 
 ## 📈 Most Used Languages
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saidworks&layout=compact&theme=algolia" alt="saidworks" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saidworks&layout=compact&bg_color=00000000&hide_border=true&title_color=3A80D2&text_color=3A80D2" alt="saidworks" />
 </p>
 
 ## 🏆 Certifications
