@@ -119,13 +119,13 @@
 
 ## 🏆 Certifications
 
+- [GitHub Copilot Certification](https://learn.microsoft.com/en-us/users/saidzitouni-6850/credentials/certification/github-copilot?tab=credentials-tab)
 - [Microsoft Applied Skills: Accelerate AI-assisted development by using GitHub Copilot](https://learn.microsoft.com/en-us/users/saidzitouni-6850/credentials/9b11c72a5ff69934?ref=https%3A%2F%2Fwww.linkedin.com%2F)
 - [Salesforce Certified AI Associate (2024)](https://trailblazer.me/id/szitouni3)
 - [AWS Certified Cloud Practitioner (2023)](https://www.credly.com/badges/e49e369d-8df2-45c0-8f9b-e9c0e7e2371e)
 - [SnowPro Associate: Platform Certification](https://achieve.snowflake.com/dd02fc3d-0630-420e-969b-eca9785cdd7e#acc.t3XlxNUp)
 - [Salesforce Certified Administrator (2022)](https://trailblazer.me/id/szitouni3)
 - Google Cybersecurity Professional Certificate (in progress)
-- GitHub Copilot Certification (in progress)
 
 ## 🏠 Homelab
 
