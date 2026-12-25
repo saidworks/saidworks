@@ -7,7 +7,6 @@ This is a personal GitHub homepage - a static markdown portfolio for GitHub user
 - **Every change must be committed and pushed** before completing the task, without asking first: `git add . && git commit -m "description" && git push`
 - Never force-push; if a push is rejected, stop and report it
 - Never commit secrets, API keys, or credentials
-- Do not modify `SaidZitouniResume.pdf`
 
 ## Structure
 
@@ -15,7 +14,6 @@ This is a personal GitHub homepage - a static markdown portfolio for GitHub user
 - `README.md` - Main profile page (GitHub profile README, renders at github.com/saidworks)
 - `images/` - Banner image (`github-banner.png`), `pen-solid.svg`, and the blue tech icons (`icons/`)
 - `resources/references.txt` - Badge reference link
-- `SaidZitouniResume.pdf` - Source of truth for professional background
 
 ## Making Changes
 
